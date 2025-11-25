@@ -1,0 +1,48 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{\numberline {1}INTRODUCCIÓN}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Antecedentes}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Descripción del problema}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Definición del problema}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Objetivos}{2}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Objetivo General}{2}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Objetivos Específicos}{2}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Justificación}{3}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Alcance y límites}{3}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Alcance}{3}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Límites}{4}{subsection.1.6.2}%
+\contentsline {section}{\numberline {1.7}Diseño metodológico}{4}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Marco metodológico}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Metodologías ágiles para un solo desarrollador}{5}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Kanban Personal}{5}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Lean Software Development}{5}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Personal Software Process (PSP)}{6}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Aplicación práctica en el proyecto de grado}{6}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Herramientas que acompañan las metodologías ágiles}{7}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Marco de desarrollo web}{7}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Análisis de frameworks front-end}{7}{subsection.2.4.1}%
+\contentsline {subsubsection}{React}{7}{subsection.2.4.1}%
+\contentsline {subsubsection}{Vue.js}{7}{subsection.2.4.1}%
+\contentsline {subsubsection}{Angular}{8}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Análisis de frameworks back-end}{8}{subsection.2.4.2}%
+\contentsline {subsubsection}{Node.js con Express}{8}{subsection.2.4.2}%
+\contentsline {subsubsection}{Django (Python)}{8}{subsection.2.4.2}%
+\contentsline {subsubsection}{Laravel (PHP)}{8}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}Gestión de bases de datos}{9}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Bases de datos relacionales}{9}{subsection.2.5.1}%
+\contentsline {subsubsection}{PostgreSQL}{9}{subsection.2.5.1}%
+\contentsline {subsubsection}{MySQL}{9}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Bases de datos NoSQL}{9}{subsection.2.5.2}%
+\contentsline {subsubsection}{MongoDB}{9}{subsection.2.5.2}%
+\contentsline {chapter}{\numberline {3}Pre experimentación}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Determinación de recursos tecnológicos}{11}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Hardware y software base}{11}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Servicios en la nube}{11}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Instalación y configuración}{12}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Configuración del entorno de desarrollo}{12}{subsection.3.2.1}%
+\contentsline {section}{\numberline {3.3}Determinación de población y muestra}{12}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Definición de usuarios objetivo}{12}{subsection.3.3.1}%
+\contentsline {section}{\numberline {3.4}Selección de instrumentos de medición}{13}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Métricas del sistema}{13}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Evaluación de desempeño}{13}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Pruebas de usabilidad}{13}{subsection.3.4.3}%
+\contentsline {chapter}{Bibliografía}{15}{subsection.3.4.3}%

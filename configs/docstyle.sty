@@ -1,21 +1,42 @@
 \ProvidesPackage{docstyle}
 
-\newcommand\nombreAutor{(Nombre del Autor)}
-\newcommand\nombreProyecto{(Nombre proyecto de grado / tesis)}
+\newcommand\nombreAutor{Jose Roberto Vargas Orellana}
+\newcommand\nombreProyecto{Sistema descentralizado de monitoreo de precios de productos básicos mediante crowdsourcing en mercados de Cochabamba}
 \newcommand\nombreTutor{(Nombre del tutor)}
-\newcommand\nombreCiudadPais{(ciudad - pais)}
-\newcommand\fecha{(Mes, Año)}
-\newcommand\nombreUniversidad{(Nombre de la universidad)}
-\newcommand\nombreFacultad{(Nombre de la facultad)}
-\newcommand\nombreCarrera{(Nombre de la carrera)}
-\newcommand\descripcion{(Proyecto de Grado / Tesis) presentado(a) para optar
-a (la mención que se desea)}
+\newcommand\nombreCiudadPais{(Cochabamba - Bolivia)}
+\newcommand\fecha{Junio, 2025}
+\newcommand\nombreUniversidad{Universidad Mayor de San Simón}
+\newcommand\nombreFacultad{Facultad de Ciencias y Tecnología}
+\newcommand\nombreCarrera{Ingeniería Informática}
+\newcommand\descripcion{Proyecto de Grado presentado(a) para optar
+a la titulación de Licenciado(a) en Ingeniería Informática}
 
 
 % Configuraciones Necesarias
 \renewcommand{\familydefault}{\sfdefault}
 \setlength\bibitemsep{3\itemsep} 
 \setlength{\parindent}{0cm}
+
+% Configurar headheight para fancyhdr
+\setlength{\headheight}{17.90562pt}
+\addtolength{\topmargin}{-5.90562pt}
+
+% Definir color para minted
+\definecolor{gray_background}{RGB}{245,245,245}
+
+% Paquetes para tablas largas
+\usepackage{longtable}
+\usepackage{ltxtable}
+\usepackage{array}
+
+% Estilos para diagramas de flujo con tikz
+\tikzstyle{decision} = [diamond, draw, fill=blue!20, 
+    text width=4.5em, text badly centered, node distance=3cm, inner sep=0pt]
+\tikzstyle{block} = [rectangle, draw, fill=blue!20, 
+    text width=5em, text centered, rounded corners, minimum height=4em]
+\tikzstyle{line} = [draw, -latex']
+\tikzstyle{cloud} = [draw, ellipse,fill=red!20, node distance=3cm,
+    minimum height=2em]
 
 \pagestyle{fancy}
 \fancyhf{}

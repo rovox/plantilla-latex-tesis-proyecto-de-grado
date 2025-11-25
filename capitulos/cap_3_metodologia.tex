@@ -1,0 +1,84 @@
+\chapter{Pre experimentación}
+
+\section{Determinación de recursos tecnológicos}
+
+Para el desarrollo eficiente del proyecto, se han identificado los siguientes recursos tecnológicos esenciales, considerando el contexto económico actual en Bolivia donde la especulación de intermediarios afecta significativamente a productores y consumidores \cite{moreira_como_2024}:
+
+\subsection{Hardware y software base}
+
+\begin{itemize}
+    \item \textbf{Computadora con entorno de desarrollo Node.js:} Es fundamental contar con un entorno de desarrollo adecuado que permita la ejecución de aplicaciones basadas en JavaScript. Node.js es una plataforma de desarrollo que permite ejecutar JavaScript en el servidor, facilitando la creación de aplicaciones web y móviles. La instalación de Node.js incluye npm (Node Package Manager), que es esencial para gestionar las dependencias del proyecto.
+    
+    \item \textbf{Emulador o dispositivo Android/iOS para pruebas móviles:} La prueba en dispositivos reales o emuladores es crucial para garantizar que la aplicación funcione correctamente en diferentes entornos. Herramientas como Android Studio o Xcode proporcionan emuladores que simulan dispositivos móviles, permitiendo realizar pruebas sin necesidad de hardware físico.
+\end{itemize}
+
+\subsection{Servicios en la nube}
+
+\begin{itemize}
+    \item \textbf{Servidor en la nube (Firebase o Render):} Firebase ofrece una plataforma backend como servicio, proporcionando bases de datos en tiempo real, autenticación de usuarios y funciones en la nube. Render es una alternativa que permite desplegar aplicaciones web y APIs con facilidad. La elección entre Firebase y Render dependerá de los requisitos específicos del proyecto.
+    
+    \item \textbf{API para geolocalización (Google Maps u OSM):} La integración de servicios de mapas es esencial para funcionalidades como la localización de usuarios y la visualización de datos geoespaciales. Google Maps API ofrece una amplia gama de servicios, mientras que OpenStreetMap (OSM) es una alternativa de código abierto.
+    
+    \item \textbf{Plataforma para almacenamiento y visualización de datos:} Herramientas como Firebase Firestore permiten almacenar datos en la nube y acceder a ellos en tiempo real. Para la visualización de datos, bibliotecas como Chart.js o Victory Native pueden ser integradas para mostrar gráficos interactivos en la aplicación.
+\end{itemize}
+
+\section{Instalación y configuración}
+
+La configuración inicial del entorno de desarrollo es crucial para el éxito del proyecto:
+
+\subsection{Configuración del entorno de desarrollo}
+
+\begin{enumerate}
+    \item \textbf{Instalación de Node.js, npm y Expo CLI:} La instalación de Node.js proporciona el entorno de ejecución necesario. Expo CLI facilita el desarrollo de aplicaciones móviles con React Native, permitiendo la creación, construcción y despliegue de aplicaciones sin necesidad de configuración nativa compleja.
+    
+    \item \textbf{Configuración de Firebase:} Se debe configurar Firebase para habilitar servicios como la autenticación de usuarios, Firestore para almacenamiento de datos y Firebase Hosting para el despliegue de la aplicación web. La integración de Firebase con React Native se puede realizar mediante la biblioteca React Native Firebase.
+    
+    \item \textbf{Integración de servicios de mapas:} Para la geolocalización, se puede utilizar la biblioteca \texttt{expo-location} para acceder a la ubicación del dispositivo. Para la visualización de mapas, \texttt{react-native-maps} es una opción popular, y se puede integrar con Google Maps API o OpenStreetMap según las preferencias del proyecto.
+    
+    \item \textbf{Configuración de repositorio en GitHub:} El uso de GitHub permite el control de versiones del código fuente, facilitando la colaboración y el seguimiento de cambios. Se recomienda inicializar un repositorio en GitHub y conectar el proyecto local con este repositorio para mantener un historial de cambios.
+\end{enumerate}
+
+\section{Determinación de población y muestra}
+
+La selección adecuada de la población y la muestra es esencial para la validación del sistema, especialmente en el contexto actual donde Bolivia ha experimentado un incremento significativo en la inflación \cite{molina_bolivia_2025}:
+
+\subsection{Definición de usuarios objetivo}
+
+\begin{itemize}
+    \item \textbf{Usuarios tipo:} Se identifican tres grupos principales de usuarios: productores, comerciantes y consumidores urbanos. Cada grupo tiene necesidades y comportamientos específicos que deben ser considerados en el diseño y funcionalidad de la aplicación.
+    
+    \item \textbf{Muestra de prueba:} Se seleccionarán entre 15 y 20 usuarios voluntarios de diferentes zonas. Esta diversidad geográfica y demográfica permitirá evaluar la aplicabilidad y usabilidad del sistema en distintos contextos.
+    
+    \item \textbf{Datos recolectados:} Se recopilarán datos como precios, unidades de medida, ubicación, fecha y fotos opcionales del producto. Esta información será almacenada en Firestore y utilizada para análisis posteriores.
+\end{itemize}
+
+\section{Selección de instrumentos de medición}
+
+Para evaluar el rendimiento y la efectividad del sistema, se utilizarán los siguientes instrumentos de medición:
+
+\subsection{Métricas del sistema}
+
+\begin{itemize}
+    \item \textbf{Tiempo de respuesta de la aplicación:} Se medirá el tiempo que tarda la aplicación en responder a las acciones del usuario, utilizando herramientas como Firebase Performance Monitoring.
+    
+    \item \textbf{Tasa de éxito en envíos de datos:} Se calculará el porcentaje de registros de datos que se envían y almacenan correctamente en la base de datos.
+    
+    \item \textbf{Cantidad de registros únicos por día:} Se contará el número de entradas únicas de datos que se registran diariamente, proporcionando una medida de la actividad del sistema.
+\end{itemize}
+
+\subsection{Evaluación de desempeño}
+
+\begin{itemize}
+    \item \textbf{Matriz de confusión para detección de precios atípicos:} Se utilizará una matriz de confusión para evaluar la precisión del sistema en la identificación de precios atípicos, implementando algoritmos de detección de anomalías.
+    
+    \item \textbf{Pruebas de validación cruzada en el sistema de anomalías:} Se aplicarán técnicas de validación cruzada para evaluar la robustez y generalización del sistema de detección de anomalías.
+\end{itemize}
+
+\subsection{Pruebas de usabilidad}
+
+\begin{itemize}
+    \item \textbf{Cuestionarios SUS (System Usability Scale):} Se administrarán cuestionarios SUS a los usuarios para obtener una medida cuantitativa de la usabilidad del sistema.
+    
+    \item \textbf{Observación de tareas asignadas:} Se observará cómo los usuarios realizan tareas específicas, como el registro de precios y la consulta por mercado, para identificar posibles problemas de usabilidad.
+\end{itemize}
+

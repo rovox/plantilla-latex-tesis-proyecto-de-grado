@@ -1,4 +1,4 @@
-% Autor: Mauricio S. Matias Conde
+% Autor: Jose Roberto Vargas Orellana
 
 % Clase de Documento, formato libro
 \documentclass[12pt,letterpaper]{book}
@@ -60,6 +60,7 @@
 % Paquete para cambiar el estilo de 
 % títulos de capítulos, secciones y 
 % subsecciones
+\usepackage{lmodern}
 \usepackage[Lenny]{fncychap}
 
 % Paquete pora importar de forma anidada
@@ -72,9 +73,7 @@
 \usepackage{enumitem}
 
 % Paquete para la inclusión de código con highlighting
-% es importante un "outputdir" ya que minted también genera 
-% archivos
-\usepackage[outputdir=build, chapter]{minted2}
+\usepackage[chapter]{minted}
 
 % Paquete para modificar el comportamiento de los listings
 \usepackage{listings}
@@ -98,20 +97,20 @@
         \listoflistings
     
     \mainmatter
-        \include{capitulos/cap_1_ejemplos_de_uso}
-        % importar demás capítulos acá ...
-
-    {
-        \backmatter
+        % Capítulos principales del proyecto
+        \include{capitulos/cap_1_introduccion}
+        \include{capitulos/cap_2_marco_metodologico}
+        \include{capitulos/cap_3_metodologia}
+    
+    \backmatter
         \bibliographystyle{apacite}
         \bibliography{bibliografia}
-    }
 
-    \appendix
-    \begin{appendices}
-        \include{anexos/anexo_A}
-        \include{anexos/anexo_B}
-    \end{appendices}
+    % \appendix
+    % \begin{appendices}
+    %     \include{anexos/anexo_A}
+    %     \include{anexos/anexo_B}
+    % \end{appendices}
     % \clearpage
     % \addappheadtotoc
     % \appendixpage

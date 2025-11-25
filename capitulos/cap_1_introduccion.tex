@@ -1,0 +1,139 @@
+
+\chapter{INTRODUCCIÓN}
+
+El presente trabajo de grado tiene como propósito desarrollar una aplicación móvil colaborativa orientada al registro y monitoreo de precios de productos alimenticios esenciales —como granos, verduras, frutas y huevo— en mercados formales e informales de la ciudad de Cochabamba, Bolivia. Este proyecto surge en un contexto marcado por una creciente informalidad en el comercio local, donde productores y comerciantes operan en condiciones de alta incertidumbre económica, afectadas por la especulación, el agio, la escasez de combustible y la inestabilidad cambiaria. Tales factores inciden directamente en la seguridad alimentaria de la región, generando una profunda desigualdad entre quienes venden y quienes compran.
+
+A esto se suma la falta de información confiable y en tiempo real sobre los precios de los alimentos, lo que impide a los ciudadanos tomar decisiones económicas informadas. En este escenario, el acceso transparente a datos verificados sobre precios, expresados en métricas estandarizadas como la arroba, kilo, libra o unidad, se convierte en una necesidad urgente. Por ello, el presente proyecto plantea una solución tecnológica participativa que, mediante la colaboración entre usuarios —productores y consumidores—, permita reducir la especulación y mejorar la equidad en los mercados locales, promoviendo así una economía más justa y transparente.
+
+\section{Antecedentes}
+
+En el contexto actual de la ciudad de Cochabamba, Bolivia, la informalidad del comercio ha crecido significativamente. Los mercados —tanto formales como informales— están marcados por condiciones de incertidumbre económica, especulación de precios, escasez de combustible e inestabilidad cambiaria \cite{swissinfo.ch_economipopular_2024}. Esto afecta directamente la seguridad alimentaria y profundiza las desigualdades entre productores y consumidores, como se evidencia en el comportamiento del Índice de Precios al Consumidor \cite{mamani_indice_2025}.
+
+Frente a esta problemática, diversas regiones del mundo han implementado plataformas colaborativas basadas en \textit{crowdsourcing} y ciencia ciudadana para el monitoreo de precios alimentarios. Iniciativas como el \textit{Food Price Crowdsourcing Africa} (FPCA), el sistema \textit{Real-Time Prices} del Banco Mundial y observatorios oficiales como el SIPC de Uruguay han demostrado que las aplicaciones móviles pueden facilitar el acceso transparente a precios estandarizados y en tiempo real, mejorando la equidad en los mercados.
+
+\section{Descripción del problema}
+
+En Cochabamba no existe un sistema confiable, abierto y actualizado que permita conocer los precios reales de productos básicos como granos, frutas, verduras y huevos. Esta falta de transparencia impide que los ciudadanos puedan tomar decisiones informadas y fomenta la especulación. Los precios pueden variar significativamente entre mercados, días o incluso horas, sin una justificación aparente y sin herramientas que permitan rastrear o verificar estos cambios.
+
+En ausencia de un sistema de monitoreo descentralizado, los consumidores pierden poder de negociación y los productores pequeños quedan expuestos a prácticas injustas de intermediarios o cadenas de distribución.
+
+\section{Definición del problema}
+
+Existe una ausencia de un sistema digital que genere gobernanza ciudadana para regular precios y especulación de insumos locales, especialmente en productos alimenticios de consumo masivo como granos, verduras, frutas y huevos, en los mercados formales e informales de Cochabamba.
+
+\textbf{Pregunta de investigación:} ¿Cómo se puede desarrollar un sistema tecnológico colaborativo que permita registrar, consultar y analizar precios de productos alimenticios esenciales en mercados de Cochabamba, mediante la participación de ciudadanos, para reducir la especulación y promover la equidad económica entre productores y consumidores?
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.9\textwidth]{img/capitulo_1/Arbol de problema.png}
+    \caption{Árbol de problemas: Ausencia de un sistema digital para la gobernanza ciudadana en el control de precios y especulación de productos alimenticios}
+    \label{fig:arbol_problema}
+\end{figure}
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Desarrollar una aplicación móvil colaborativa para el registro y monitoreo de precios de granos, verduras, frutas y huevo, en mercados formales e informales de Cochabamba donde usuarios (consumidores y productores) puedan consultar datos verificados y reportar precios en tiempo real, de modo que promuevan la transparencia de precios con métricas estandarizadas (arroba, kilo, libra, unidad), para reducir la especulación y mejorar la equidad para productores y consumidores.
+
+\subsection{Objetivos Específicos}
+
+\begin{enumerate}
+    \item Clasificar los productos y unidades para construir un catálogo base que permita comparaciones y promedios de precio confiables.
+    \item Implementar funcionalidades de captura y almacenamiento de precios con posibilidad de selección de mercado o georreferenciación.
+    \item Desarrollar un sistema de cálculo de promedios diarios, semanales y mensuales, con detección de anomalías de precio.
+\end{enumerate}
+
+\section{Justificación}
+
+Este proyecto responde a una necesidad social urgente: el acceso transparente y participativo a la información de precios alimentarios. La importancia del control de precios como política económica ha sido ampliamente debatida \cite{economy_control_2024}, y la implementación de sistemas de monitoreo ciudadano puede contribuir significativamente al análisis de canastas básicas e inflación \cite{orihuelarobertogmail.com_canastas_2025}.
+
+A través de una aplicación móvil que empodere tanto a productores como a consumidores, se podrá reducir la especulación, aumentar la competencia justa y contribuir a la seguridad alimentaria de la región. Además, el uso de métricas estandarizadas permitirá una mejor comparación entre mercados y facilitará la toma de decisiones informadas.
+
+\section{Alcance y límites}
+
+\subsection{Alcance}
+
+\begin{itemize}
+    \item El sistema abarcará mercados formales e informales de la ciudad de Cochabamba.
+    \item Permitirá el registro de precios de productos básicos: granos, verduras, frutas y huevos.
+    \item Ofrecerá análisis de precios por tiempo y por ubicación, con alertas de anomalías.
+    \item Incluirá funcionalidades de lista de compras y consulta histórica.
+\end{itemize}
+
+\subsection{Límites}
+
+\begin{itemize}
+    \item La confiabilidad de los datos depende de la participación activa y responsable de los usuarios.
+    \item El sistema no regulará precios ni sancionará prácticas comerciales.
+    \item El desarrollo estará limitado a los recursos tecnológicos y humanos disponibles durante el periodo del trabajo de grado.
+\end{itemize}
+
+\section{Diseño metodológico}
+El cronograma de las partes metodológicas más importantes del proyecto se detalla a continuación:
+
+\begin{center}
+\scriptsize
+\begin{longtable}{|p{1.8cm}|p{4cm}|p{1.2cm}|p{1.2cm}|p{3.5cm}|}
+\hline
+\textbf{Fase} & \textbf{Actividad} & \textbf{Inicio} & \textbf{Fin} & \textbf{Resultado Esperado} \\ \hline
+\endfirsthead
+
+\hline
+\textbf{Fase} & \textbf{Actividad} & \textbf{Inicio} & \textbf{Fin} & \textbf{Resultado Esperado} \\ \hline
+\endhead
+
+\hline
+\multicolumn{5}{|r|}{\textit{Continúa en la siguiente página...}} \\
+\hline
+\endfoot
+
+\hline
+\endlastfoot
+
+Investigación & Análisis de tecnologías móviles (React Native, Flutter) & 27/05 & 09/06 & Selección tecnológica fundamentada \\ \hline
+
+~ & Configuración y pruebas con React Native + Expo & 10/06 & 23/06 & Entorno de desarrollo funcional \\ \hline
+
+~ & Evaluación de librerías de geolocalización & 24/06 & 30/06 & Librería GPS seleccionada \\ \hline
+
+~ & Comparación de bases de datos (Firebase, Supabase) & 01/07 & 07/07 & Arquitectura de datos definida \\ \hline
+
+Planificación & Definición del stack tecnológico final & 08/07 & 12/07 & Stack técnico confirmado \\ \hline
+
+~ & Metodología ágil y organización del proyecto & 13/07 & 17/07 & Plan de trabajo estructurado \\ \hline
+
+Catálogo & Clasificación de productos alimenticios & 18/07 & 24/07 & Catálogo base organizado \\ \hline
+
+~ & Estandarización de unidades de medida & 25/07 & 30/07 & Sistema unificado de métricas \\ \hline
+
+Diseño UI/UX & Mockups de pantallas principales & 31/07 & 13/08 & Interfaces diseñadas \\ \hline
+
+~ & Validación de diseño con usuarios & 14/08 & 20/08 & Diseño validado y optimizado \\ \hline
+
+Desarrollo & Proyecto base en React Native & 21/08 & 27/08 & App base con navegación \\ \hline
+
+~ & Repositorio y control de versiones & 28/08 & 31/08 & Código versionado en GitHub \\ \hline
+
+~ & Configuración de base de datos & 01/09 & 10/09 & Backend operativo \\ \hline
+
+~ & Estructura de datos implementada & 11/09 & 20/09 & BD lista para usar \\ \hline
+
+Funcionalidades & Sistema de registro de precios & 21/09 & 05/10 & Módulo de captura funcional \\ \hline
+
+~ & Integración con geolocalización & 06/10 & 15/10 & GPS integrado al sistema \\ \hline
+
+~ & Lista de compras personalizable & 16/10 & 25/10 & Funcionalidad auxiliar completa \\ \hline
+
+~ & Consulta de datos históricos & 26/10 & 05/11 & Interfaz de consultas operativa \\ \hline
+
+Análisis & Cálculo de promedios estadísticos & 06/11 & 20/11 & Módulo de análisis funcional \\ \hline
+
+~ & Detección de anomalías en precios & 21/11 & 30/11 & Sistema de alertas implementado \\ \hline
+
+Finalización & Pruebas integrales y ajustes & 01/12 & 10/12 & Aplicación validada \\ \hline
+
+~ & Documentación y entregables finales & 11/12 & 20/12 & Proyecto completo documentado \\ \hline
+
+\end{longtable}
+\end{center}

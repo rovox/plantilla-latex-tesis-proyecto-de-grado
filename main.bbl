@@ -1,0 +1,299 @@
+\begin{thebibliography}{}
+
+\bibitem [\protect \citeauthoryear {%
+Anderson%
+}{%
+Anderson%
+}{%
+{\protect \APACyear {2010}}%
+}]{%
+anderson_kanban:_2010}
+\APACinsertmetastar {%
+anderson_kanban:_2010}%
+\begin{APACrefauthors}%
+Anderson, D\BPBI J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2010}.
+\newblock
+\APACrefbtitle {Kanban: successful evolutionary change for your technology
+  business} {Kanban: successful evolutionary change for your technology
+  business}.
+\newblock
+\APACaddressPublisher{Sequim, Washington}{Blue Hole Press}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Beck%
+\ \protect \BOthers {.}}{%
+Beck%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2001}}%
+}]{%
+beck_manifesto_2001}
+\APACinsertmetastar {%
+beck_manifesto_2001}%
+\begin{APACrefauthors}%
+Beck, K.%
+, Beedle, M.%
+, van Bennekum, A.%
+, Cockburn, A.%
+, Cunningham, W.%
+, Fowler, M.%
+\BDBL {}Thomas, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2001}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Manifesto for Agile Software Development} {Manifesto for
+  agile software development}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Agile Alliance}{}{}{}.
+\newblock
+\begin{APACrefURL} \url{https://agilemanifesto.org/} \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Dybå%
+\ \BBA {} Dingsøyr%
+}{%
+Dybå%
+\ \BBA {} Dingsøyr%
+}{%
+{\protect \APACyear {2008}}%
+}]{%
+dybaa_empirical_2008}
+\APACinsertmetastar {%
+dybaa_empirical_2008}%
+\begin{APACrefauthors}%
+Dybå, T.%
+\BCBT {}\ \BBA {} Dingsøyr, T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2008}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Empirical studies of agile software development: A
+  systematic review} {Empirical studies of agile software development: A
+  systematic review}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Information and Software
+  Technology}{50}{9-10}{833--859}.
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.infsof.2008.01.006} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{Economy}%
+}{%
+{Economy}%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+economy_control_2024}
+\APACinsertmetastar {%
+economy_control_2024}%
+\begin{APACrefauthors}%
+{Economy}.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{{\APACmonth{12}}}{}.
+\newblock
+\APACrefbtitle {Control de precios: el remedio peor que la enfermedad.}
+  {Control de precios: el remedio peor que la enfermedad.}
+\newblock
+\begin{APACrefURL}
+  [{2025-06-02}]\url{https://www.economy.com.bo/opinion/orlando-saucedo-vaca/control-precios-remedio-peor-que-enfermedad/20241206091638016224.html}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mamani%
+}{%
+Mamani%
+}{%
+{\protect \APACyear {2025}}%
+}]{%
+mamani_indice_2025}
+\APACinsertmetastar {%
+mamani_indice_2025}%
+\begin{APACrefauthors}%
+Mamani, A\BPBI B\BPBI L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{{\APACmonth{05}}}{}.
+\newblock
+\APACrefbtitle {El Índice de {Precios} al {Consumidor} registró una
+  variación positiva de 0,90\% en abril 2025.} {El Índice de {Precios} al
+  {Consumidor} registró una variación positiva de 0,90\% en abril 2025.}
+\newblock
+\begin{APACrefURL}
+  [{2025-06-02}]\url{https://www.ine.gob.bo/index.php/el-indice-de-precios-al-consumidor-registro-una-variacion-positiva-de-090-en-abril-2025/}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Molina%
+\ \BBA {} Vargas%
+}{%
+Molina%
+\ \BBA {} Vargas%
+}{%
+{\protect \APACyear {2025}}%
+}]{%
+molina_bolivia_2025}
+\APACinsertmetastar {%
+molina_bolivia_2025}%
+\begin{APACrefauthors}%
+Molina, P.%
+\BCBT {}\ \BBA {} Vargas, R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{{\APACmonth{05}}}{}.
+\newblock
+\APACrefbtitle {Bolivia enfrenta incremento de inflación en productos básicos
+  durante 2025.} {Bolivia enfrenta incremento de inflación en productos
+  básicos durante 2025.}
+\newblock
+\begin{APACrefURL}
+  [{2025-06-02}]\url{https://www.ine.gob.bo/index.php/bolivia-enfrenta-incremento-inflacion-productos-basicos/}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Moreira%
+\ \BBA {} Santos%
+}{%
+Moreira%
+\ \BBA {} Santos%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+moreira_como_2024}
+\APACinsertmetastar {%
+moreira_como_2024}%
+\begin{APACrefauthors}%
+Moreira, C.%
+\BCBT {}\ \BBA {} Santos, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{{\APACmonth{09}}}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Cómo pueden las nuevas tecnologías ayudar a reducir
+  los precios de los alimentos} {Cómo pueden las nuevas tecnologías ayudar a
+  reducir los precios de los alimentos}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{FAO Noticias}{}{}{}.
+\newblock
+\begin{APACrefURL}
+  [{2025-06-02}]\url{https://www.fao.org/news/story/es/item/1427654/icode/}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{orihuelaroberto@gmail.com}%
+}{%
+{orihuelaroberto@gmail.com}%
+}{%
+{\protect \APACyear {2025}}%
+}]{%
+orihuelarobertogmail.com_canastas_2025}
+\APACinsertmetastar {%
+orihuelarobertogmail.com_canastas_2025}%
+\begin{APACrefauthors}%
+{orihuelaroberto@gmail.com}.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{{\APACmonth{04}}}{}.
+\newblock
+\APACrefbtitle {Canastas básicas e inflación -.} {Canastas básicas e
+  inflación -.}
+\newblock
+\begin{APACrefURL}
+  [{2025-06-02}]\url{https://populi.org.bo/canastas-basicas-e-inflacion/}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Pressman%
+\ \BBA {} Maxim%
+}{%
+Pressman%
+\ \BBA {} Maxim%
+}{%
+{\protect \APACyear {2017}}%
+}]{%
+pressman_software_2017}
+\APACinsertmetastar {%
+pressman_software_2017}%
+\begin{APACrefauthors}%
+Pressman, R\BPBI S.%
+\BCBT {}\ \BBA {} Maxim, B\BPBI R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2017}.
+\newblock
+\APACrefbtitle {Software Engineering: A Practitioner's Approach} {Software
+  engineering: A practitioner's approach}\ (\PrintOrdinal{8}\ \BEd).
+\newblock
+\APACaddressPublisher{New York}{McGraw-Hill Education}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Sommerville%
+}{%
+Sommerville%
+}{%
+{\protect \APACyear {2016}}%
+}]{%
+sommerville_software_2016}
+\APACinsertmetastar {%
+sommerville_software_2016}%
+\begin{APACrefauthors}%
+Sommerville, I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2016}.
+\newblock
+\APACrefbtitle {Software Engineering} {Software engineering}\
+  (\PrintOrdinal{10}\ \BEd).
+\newblock
+\APACaddressPublisher{Boston}{Pearson}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+swissinfo.ch%
+}{%
+swissinfo.ch%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+swissinfo.ch_economipopular_2024}
+\APACinsertmetastar {%
+swissinfo.ch_economipopular_2024}%
+\begin{APACrefauthors}%
+swissinfo.ch, S\BPBI W\BPBI I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{{\APACmonth{07}}}{}.
+\newblock
+\APACrefbtitle {Economía popular boliviana resiste "intento de golpe" entre
+  especulación y sobreprecios.} {Economía popular boliviana resiste "intento
+  de golpe" entre especulación y sobreprecios.}
+\newblock
+\begin{APACrefURL}
+  [{2025-06-02}]\url{https://www.swissinfo.ch/spa/economía-popular-boliviana-resiste-"intento-de-golpe"-entre-especulación-y-sobreprecios/82402107}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}

@@ -1,0 +1,158 @@
+\chapter{Análisis y Diseño}
+
+Este capítulo presenta el análisis detallado de los requerimientos del sistema y el diseño de la solución tecnológica propuesta.
+
+\section{Análisis de Requerimientos}
+
+\subsection{Requerimientos Funcionales}
+
+\begin{enumerate}
+    \item \textbf{Gestión de usuarios}
+    \begin{itemize}
+        \item El sistema debe permitir registro de usuarios
+        \item El sistema debe autenticar usuarios existentes
+        \item El sistema debe mantener perfiles de usuario
+    \end{itemize}
+    
+    \item \textbf{Catálogo de productos}
+    \begin{itemize}
+        \item El sistema debe mantener un catálogo predefinido de productos
+        \item El sistema debe clasificar productos por categorías
+        \item El sistema debe estandarizar unidades de medida
+    \end{itemize}
+    
+    \item \textbf{Registro de precios}
+    \begin{itemize}
+        \item El sistema debe permitir seleccionar productos del catálogo
+        \item El sistema debe capturar precio y ubicación
+        \item El sistema debe validar datos ingresados
+        \item El sistema debe almacenar registros con timestamp
+    \end{itemize}
+    
+    \item \textbf{Consulta de información}
+    \begin{itemize}
+        \item El sistema debe mostrar precios actuales por producto
+        \item El sistema debe permitir filtrar por ubicación y fecha
+        \item El sistema debe calcular promedios estadísticos
+        \item El sistema debe mostrar tendencias históricas
+    \end{itemize}
+    
+    \item \textbf{Detección de anomalías}
+    \begin{itemize}
+        \item El sistema debe identificar variaciones atípicas de precios
+        \item El sistema debe generar alertas automáticas
+        \item El sistema debe mostrar comparaciones entre mercados
+    \end{itemize}
+\end{enumerate}
+
+\subsection{Requerimientos No Funcionales}
+
+\begin{itemize}
+    \item \textbf{Usabilidad}: Interfaz intuitiva para usuarios con diferentes niveles de experiencia tecnológica
+    \item \textbf{Disponibilidad}: Funcionamiento offline básico para consultas
+    \item \textbf{Escalabilidad}: Soporte para crecimiento de usuarios y datos
+    \item \textbf{Seguridad}: Protección de datos personales y validación de entradas
+    \item \textbf{Rendimiento}: Tiempo de respuesta menor a 3 segundos
+\end{itemize}
+
+\section{Arquitectura del Sistema}
+
+\subsection{Patrón Arquitectónico}
+
+La aplicación sigue el patrón \textbf{Cliente-Servidor} con las siguientes características:
+
+\begin{itemize}
+    \item \textbf{Cliente}: Aplicación móvil React Native
+    \item \textbf{Servidor}: Backend en la nube (Firebase)
+    \item \textbf{Comunicación}: API REST y sincronización en tiempo real
+\end{itemize}
+
+\subsection{Componentes del Sistema}
+
+\begin{enumerate}
+    \item \textbf{Frontend Móvil}
+    \begin{itemize}
+        \item Interfaz de usuario en React Native
+        \item Gestión de estado local
+        \item Módulo de geolocalización
+        \item Cache local para funcionamiento offline
+    \end{itemize}
+    
+    \item \textbf{Backend en la Nube}
+    \begin{itemize}
+        \item Base de datos Firestore
+        \item Autenticación Firebase Auth
+        \item Funciones en la nube para procesamiento
+        \item API de geolocalización
+    \end{itemize}
+    
+    \item \textbf{Servicios Externos}
+    \begin{itemize}
+        \item Google Maps API para mapas y geocodificación
+        \item Servicios de notificaciones push
+    \end{itemize}
+\end{enumerate}
+
+\section{Diseño de la Base de Datos}
+
+\subsection{Modelo de Datos}
+
+Las principales entidades del sistema son:
+
+\begin{itemize}
+    \item \textbf{Usuarios}: Información de perfil y autenticación
+    \item \textbf{Productos}: Catálogo con categorías y unidades
+    \item \textbf{Mercados}: Ubicaciones donde se registran precios
+    \item \textbf{Registros}: Datos de precios con metadata temporal y espacial
+    \item \textbf{Anomalías}: Detección automática de variaciones atípicas
+\end{itemize}
+
+\subsection{Estructura en Firestore}
+
+\begin{itemize}
+    \item \texttt{users/\{userId\}}: Perfiles de usuario
+    \item \texttt{products/\{productId\}}: Catálogo de productos
+    \item \texttt{markets/\{marketId\}}: Información de mercados
+    \item \texttt{price\_records/\{recordId\}}: Registros de precios
+    \item \texttt{price\_analytics/\{productId\}}: Estadísticas calculadas
+\end{itemize}
+
+\section{Diseño de Interfaz de Usuario}
+
+\subsection{Principios de Diseño}
+
+\begin{itemize}
+    \item \textbf{Simplicidad}: Interfaces minimalistas y claras
+    \item \textbf{Consistencia}: Patrones visuales unificados
+    \item \textbf{Accesibilidad}: Soporte para diferentes capacidades
+    \item \textbf{Responsive}: Adaptación a diferentes tamaños de pantalla
+\end{itemize}
+
+\subsection{Flujo de Navegación}
+
+\begin{enumerate}
+    \item \textbf{Pantalla de inicio}: Acceso rápido a funciones principales
+    \item \textbf{Registro de precios}: Formulario guiado paso a paso
+    \item \textbf{Consulta de precios}: Lista filtrable y mapas interactivos
+    \item \textbf{Perfil de usuario}: Configuración y historial personal
+    \item \textbf{Estadísticas}: Dashboards con gráficos y tendencias
+\end{enumerate}
+
+\section{Algoritmos de Procesamiento}
+
+\subsection{Cálculo de Promedios}
+
+\begin{itemize}
+    \item Promedio simple por período temporal
+    \item Promedio ponderado por frecuencia de registros
+    \item Mediana para reducir impacto de valores atípicos
+\end{itemize}
+
+\subsection{Detección de Anomalías}
+
+\begin{enumerate}
+    \item Cálculo de desviación estándar histórica
+    \item Identificación de valores fuera del rango normal (±2σ)
+    \item Análisis de tendencias temporales
+    \item Generación de alertas automáticas
+\end{enumerate}

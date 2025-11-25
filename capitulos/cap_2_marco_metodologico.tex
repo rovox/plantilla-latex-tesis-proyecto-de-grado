@@ -1,0 +1,188 @@
+
+
+\chapter{Marco metodológico}
+
+\section{Metodologías ágiles para un solo desarrollador}
+
+En el contexto de un proyecto de grado, donde el desarrollo recae sobre una única persona, es esencial adoptar metodologías ágiles que promuevan la eficiencia, organización y adaptabilidad \cite{beck_manifesto_2001}. A continuación, se detallan enfoques ágiles que se ajustan a este escenario:
+
+\subsection{Kanban Personal}
+
+\textit{Kanban} es una metodología visual que permite gestionar el flujo de trabajo mediante un tablero dividido en columnas que representan las etapas del proceso (por ejemplo, ``Por hacer'', ``En progreso'', ``Hecho''). Aunque tradicionalmente se asocia con equipos, su aplicación individual es altamente efectiva \cite{anderson_kanban:_2010} para:
+
+\begin{itemize}
+    \item \textbf{Visualizar el progreso:} Tener una representación clara de las tareas y su estado actual.
+    \item \textbf{Limitar el trabajo en curso (WIP):} Evitar la sobrecarga de tareas simultáneas, enfocándose en completar lo iniciado antes de comenzar nuevas actividades.
+    \item \textbf{Identificar cuellos de botella:} Detectar áreas donde el proceso se ralentiza, permitiendo ajustes oportunos.
+\end{itemize}
+
+Herramientas como \textit{Trello} o \textit{Notion} son ideales para implementar un tablero Kanban personal.
+
+\subsection{Lean Software Development}
+
+Inspirada en el Sistema de Producción de Toyota, la metodología \textit{Lean Software Development} se centra en la eficiencia y la eliminación de desperdicios. Sus principios clave incluyen:
+
+\begin{itemize}
+    \item \textbf{Eliminar desperdicios:} Identificar y eliminar actividades que no aportan valor al proyecto.
+    \item \textbf{Ampliar el aprendizaje:} Fomentar la experimentación y el aprendizaje continuo.
+    \item \textbf{Decidir lo más tarde posible:} Postergar decisiones hasta contar con la información necesaria.
+    \item \textbf{Entregar lo más rápido posible:} Reducir los tiempos de entrega para obtener retroalimentación temprana.
+\end{itemize}
+
+Esta metodología es particularmente útil para proyectos con recursos limitados, como los de grado, ya que permite maximizar el valor entregado al cliente (en este caso, el usuario final) mientras se minimizan los recursos innecesarios.
+
+\subsection{Personal Software Process (PSP)}
+
+El \textit{Personal Software Process} (PSP) es un enfoque que permite a los desarrolladores gestionar su propio proceso de trabajo \cite{pressman_software_2017}. Aunque tradicionalmente se aplica en entornos colaborativos, sus principios pueden adaptarse a un contexto individual. PSP enfatiza:
+
+\begin{itemize}
+    \item \textbf{Planificación detallada:} Establecer objetivos claros y estimaciones realistas.
+    \item \textbf{Seguimiento del progreso:} Registrar el tiempo dedicado a cada tarea y comparar con las estimaciones.
+    \item \textbf{Mejora continua:} Analizar los resultados para identificar áreas de mejora en futuras actividades.
+\end{itemize}
+
+Implementar PSP ayuda a desarrollar una disciplina personal en la gestión del tiempo y la calidad del trabajo.
+
+
+
+\section{Aplicación práctica en el proyecto de grado}
+
+Para la implementación efectiva de estas metodologías ágiles en un proyecto de grado, se propone la siguiente estrategia basada en estudios empíricos sobre metodologías de desarrollo ágil \cite{dybaa_empirical_2008}:
+
+\begin{enumerate}
+    \item \textbf{Inicio del proyecto:} Establecer un tablero Kanban con las columnas ``Por hacer'', ``En progreso'' y ``Hecho''. Incluir todas las tareas identificadas en el cronograma del proyecto.
+    
+    \item \textbf{Planificación semanal:} Al inicio de cada semana, seleccionar las tareas a realizar, estimar el tiempo necesario y moverlas a la columna ``En progreso'' al comenzar.
+    
+    \item \textbf{Seguimiento diario:} Registrar el tiempo dedicado a cada tarea y comparar con las estimaciones para evaluar la precisión de la planificación.
+    
+    \item \textbf{Revisión semanal:} Al final de cada semana, revisar el progreso realizado, identificar tareas no completadas y ajustar el plan para la siguiente semana.
+    
+    \item \textbf{Aplicación de Lean:} Durante el desarrollo, identificar actividades que no aportan valor y eliminarlas para optimizar el proceso.
+    
+\end{enumerate}
+
+\section{Herramientas que acompañan las metodologías ágiles}
+
+Para facilitar la implementación de estas metodologías ágiles, se recomiendan las siguientes herramientas:
+
+\begin{itemize}
+    \item \textbf{Trello o Notion:} Para la gestión visual de tareas mediante tableros Kanban.
+    \item \textbf{TickTick:} Para el seguimiento del tiempo dedicado a cada tarea.
+    \item \textbf{Figma , Excalidraw:} Para el diseño de interfaces de usuario.
+    \item \textbf{Git y GitHub:} Para el control de versiones y colaboración en el código.
+\end{itemize}
+
+\section{Marco de desarrollo web}
+
+\subsection{Análisis de frameworks front-end}
+
+El desarrollo de aplicaciones web modernas requiere la selección de herramientas y frameworks que faciliten la creación de interfaces de usuario interactivas y eficientes \cite{sommerville_software_2016}. A continuación, se analizan las principales opciones disponibles:
+
+\subsubsection{React}
+
+\textit{React} es una biblioteca de JavaScript desarrollada por Facebook para construir interfaces de usuario. Sus características principales incluyen:
+
+\begin{itemize}
+    \item \textbf{Componentes reutilizables:} Permite crear componentes modulares que pueden reutilizarse en diferentes partes de la aplicación.
+    \item \textbf{Virtual DOM:} Optimiza el rendimiento mediante un DOM virtual que minimiza las actualizaciones directas al DOM real.
+    \item \textbf{Ecosistema robusto:} Cuenta con una amplia comunidad y gran cantidad de librerías complementarias.
+    \item \textbf{JSX:} Sintaxis que permite escribir HTML dentro de JavaScript de manera intuitiva.
+\end{itemize}
+
+\subsubsection{Vue.js}
+
+\textit{Vue.js} es un framework progresivo para construir interfaces de usuario. Se destaca por:
+
+\begin{itemize}
+    \item \textbf{Curva de aprendizaje suave:} Más fácil de aprender comparado con otros frameworks.
+    \item \textbf{Flexibilidad:} Puede integrarse gradualmente en proyectos existentes.
+    \item \textbf{Documentación excelente:} Posee una documentación muy clara y completa.
+    \item \textbf{Plantillas declarativas:} Utiliza plantillas HTML familiares con sintaxis simple.
+\end{itemize}
+
+\subsubsection{Angular}
+
+\textit{Angular} es un framework completo desarrollado por Google. Sus principales características son:
+
+\begin{itemize}
+    \item \textbf{Framework completo:} Incluye todo lo necesario para desarrollar aplicaciones complejas.
+    \item \textbf{TypeScript nativo:} Utiliza TypeScript por defecto, proporcionando tipado estático.
+    \item \textbf{Arquitectura robusta:} Ideal para aplicaciones empresariales de gran escala.
+    \item \textbf{CLI potente:} Herramientas de línea de comandos para scaffolding y desarrollo.
+\end{itemize}
+
+\subsection{Análisis de frameworks back-end}
+
+Para el desarrollo del servidor y la lógica de negocio, se consideran las siguientes opciones:
+
+\subsubsection{Node.js con Express}
+
+\textit{Node.js} permite ejecutar JavaScript en el servidor, mientras que \textit{Express} es un framework minimalista para Node.js:
+
+\begin{itemize}
+    \item \textbf{JavaScript unificado:} Mismo lenguaje para front-end y back-end.
+    \item \textbf{Rendimiento asíncrono:} Excelente para aplicaciones I/O intensivas.
+    \item \textbf{NPM ecosystem:} Acceso a miles de paquetes y librerías.
+    \item \textbf{Flexibilidad:} Framework no opinionado que permite diferentes arquitecturas.
+\end{itemize}
+
+\subsubsection{Django (Python)}
+
+\textit{Django} es un framework web de alto nivel para Python:
+
+\begin{itemize}
+    \item \textbf{Batteries included:} Incluye muchas funcionalidades por defecto (ORM, admin, autenticación).
+    \item \textbf{Seguridad:} Protecciones integradas contra vulnerabilidades comunes.
+    \item \textbf{Escalabilidad:} Utilizado por sitios de alto tráfico como Instagram.
+    \item \textbf{Comunidad activa:} Gran cantidad de paquetes y documentación disponible.
+\end{itemize}
+
+\subsubsection{Laravel (PHP)}
+
+\textit{Laravel} es un framework web para PHP que se destaca por:
+
+\begin{itemize}
+    \item \textbf{Sintaxis elegante:} Código limpio y expresivo.
+    \item \textbf{Artisan CLI:} Herramientas de línea de comandos para tareas comunes.
+    \item \textbf{Eloquent ORM:} ORM intuitivo para interactuar con bases de datos.
+    \item \textbf{Ecosistema completo:} Herramientas adicionales como Forge, Envoyer, etc.
+\end{itemize}
+
+\section{Gestión de bases de datos}
+
+\subsection{Bases de datos relacionales}
+
+Las bases de datos relacionales siguen siendo una opción sólida para muchas aplicaciones:
+
+\subsubsection{PostgreSQL}
+
+\begin{itemize}
+    \item \textbf{ACID compliant:} Garantiza la integridad de los datos.
+    \item \textbf{Extensibilidad:} Soporte para tipos de datos personalizados y extensiones.
+    \item \textbf{Rendimiento:} Optimizaciones avanzadas para consultas complejas.
+    \item \textbf{JSON nativo:} Soporte para datos semi-estructurados.
+\end{itemize}
+
+\subsubsection{MySQL}
+
+\begin{itemize}
+    \item \textbf{Popularidad:} Ampliamente utilizada y documentada.
+    \item \textbf{Rendimiento:} Excelente para aplicaciones de lectura intensiva.
+    \item \textbf{Facilidad de uso:} Configuración y administración sencillas.
+    \item \textbf{Compatibilidad:} Soporte en la mayoría de proveedores de hosting.
+\end{itemize}
+
+\subsection{Bases de datos NoSQL}
+
+Para aplicaciones que requieren flexibilidad en el esquema de datos:
+
+\subsubsection{MongoDB}
+
+\begin{itemize}
+    \item \textbf{Documentos JSON:} Almacenamiento de datos en formato similar a JSON.
+    \item \textbf{Escalabilidad horizontal:} Fácil distribución en múltiples servidores.
+    \item \textbf{Consultas flexibles:} No requiere esquema fijo predefinido.
+    \item \textbf{Agregaciones:} Pipeline de agregación potente para análisis de datos.
+\end{itemize}
+

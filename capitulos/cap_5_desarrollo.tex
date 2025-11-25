@@ -1,0 +1,60 @@
+\chapter{Desarrollo}
+
+Este capítulo se enfoca en la implementación del sistema tecnológico colaborativo para el registro y monitoreo de precios de productos alimenticios esenciales en Cochabamba.
+
+\section{Arquitectura del Sistema}
+
+La aplicación móvil se desarrolla bajo una arquitectura cliente-servidor, donde el frontend móvil se comunica con un backend en la nube para el almacenamiento y procesamiento de datos.
+
+\subsection{Tecnologías Utilizadas}
+
+\begin{itemize}
+    \item \textbf{Frontend}: React Native con Expo
+    \item \textbf{Backend}: Node.js con Express
+    \item \textbf{Base de datos}: Firebase Firestore
+    \item \textbf{Geolocalización}: Google Maps API
+    \item \textbf{Autenticación}: Firebase Authentication
+\end{itemize}
+
+\section{Implementación del Catálogo de Productos}
+
+El catálogo base incluye las siguientes categorías:
+
+\begin{enumerate}
+    \item \textbf{Granos}: Arroz, quinua, avena, cebada
+    \item \textbf{Verduras}: Tomate, cebolla, zanahoria, lechuga, papa
+    \item \textbf{Frutas}: Manzana, plátano, naranja, durazno
+    \item \textbf{Proteínas}: Huevo, pollo, carne de res
+\end{enumerate}
+
+\section{Funcionalidades Principales}
+
+\subsection{Registro de Precios}
+
+Los usuarios pueden registrar precios especificando:
+\begin{itemize}
+    \item Producto seleccionado del catálogo
+    \item Precio por unidad estandarizada
+    \item Ubicación (manual o GPS)
+    \item Fecha y hora automática
+\end{itemize}
+
+\subsection{Consulta de Precios}
+
+La aplicación permite:
+\begin{itemize}
+    \item Visualizar precios actuales por producto
+    \item Filtrar por ubicación y fechas
+    \item Comparar precios entre mercados
+    \item Ver tendencias históricas
+\end{itemize}
+
+\section{Algoritmos de Detección de Anomalías}
+
+Se implementan algoritmos simples para detectar variaciones atípicas en los precios:
+
+\begin{itemize}
+    \item Cálculo de desviación estándar
+    \item Identificación de valores atípicos (outliers)
+    \item Alertas automáticas por variaciones superiores al 25\%
+\end{itemize}
